@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">selenium_sports</title>
+  <desc id="d">Banner: a badminton racket and a shuttlecock next to a calendar page that says Saturday nine o'clock.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="700" cy="150" r="190" fill="#CFE6DC"/><circle cx="940" cy="330" r="130" fill="#F8E6B8"/><rect x="440" y="286" width="560" height="74" fill="#B9DCCB"/>
+    <path d="M470 300 H1000 M470 330 H1000 M640 300 V360 M860 300 V360" stroke="#FFFFFF" stroke-width="5" opacity="0.9"/>
+    <g transform="rotate(28 700 150)">
+      <defs><clipPath id="head"><ellipse cx="700" cy="150" rx="70" ry="92"/></clipPath></defs>
+      <ellipse cx="706" cy="158" rx="76" ry="98" fill="#1F3B3A" opacity="0.18"/>
+      <ellipse cx="700" cy="150" rx="76" ry="98" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="8"/>
+      <g clip-path="url(#head)"><line x1="606" y1="40" x2="606" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="622" y1="40" x2="622" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="638" y1="40" x2="638" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="654" y1="40" x2="654" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="670" y1="40" x2="670" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="686" y1="40" x2="686" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="702" y1="40" x2="702" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="718" y1="40" x2="718" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="734" y1="40" x2="734" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="750" y1="40" x2="750" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="766" y1="40" x2="766" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="782" y1="40" x2="782" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="798" y1="40" x2="798" y2="260" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="52" x2="800" y2="52" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="68" x2="800" y2="68" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="84" x2="800" y2="84" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="100" x2="800" y2="100" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="116" x2="800" y2="116" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="132" x2="800" y2="132" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="148" x2="800" y2="148" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="164" x2="800" y2="164" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="180" x2="800" y2="180" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="196" x2="800" y2="196" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="212" x2="800" y2="212" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="228" x2="800" y2="228" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/><line x1="600" y1="244" x2="800" y2="244" stroke="#1F3B3A" stroke-width="2" opacity="0.55"/></g>
+      <rect x="694" y="246" width="12" height="74" fill="#1F3B3A"/>
+      <rect x="686" y="312" width="28" height="78" rx="10" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/>
+      <path d="M690 334 h20 M690 352 h20 M690 370 h20" stroke="#1F3B3A" stroke-width="3" opacity="0.5"/>
+    </g>
+    <g transform="translate(596 96) rotate(-32)">
+      <path d="M-30 -60 L30 -60 L12 0 L-12 0 Z" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M0 0 L-26 -58" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/><path d="M0 0 L-13 -58" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/><path d="M0 0 L0 -58" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/><path d="M0 0 L13 -58" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/><path d="M0 0 L26 -58" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-22 -34 H22" stroke="#1F3B3A" stroke-width="3"/>
+      <path d="M-12 0 H12 V8 Q0 26 -12 8 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(6 880 230)">
+      <rect x="806" y="156" width="170" height="156" rx="16" fill="#1F3B3A" opacity="0.18" transform="translate(7 9)"/>
+      <rect x="800" y="150" width="170" height="156" rx="16" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/>
+      <path d="M800 196 V166 Q800 150 816 150 H954 Q970 150 970 166 V196 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/>
+      <text x="885" y="182" text-anchor="middle" class="sans" font-size="20" font-weight="700" letter-spacing="6" fill="#FFFFFF">週六</text>
+      <g fill="#F7F5EF" stroke="#1F3B3A" stroke-width="3"><rect x="832" y="138" width="10" height="26" rx="5"/><rect x="928" y="138" width="10" height="26" rx="5"/></g>
+      <text x="885" y="258" text-anchor="middle" class="mono" font-size="44" font-weight="700" fill="#1F3B3A">09:00</text>
+      <text x="885" y="288" text-anchor="middle" class="sans" font-size="15" fill="#5E7472">開放預約</text>
+    </g>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYTHON · WINDOWS 排程</text>
+    <text x="62" y="166" class="serif" font-size="44" font-weight="700" fill="#1F3B3A">selenium_sports</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">羽球場預約小幫手：時間到了，幫你開好頁面</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="116" height="34" rx="17" fill="#F6DCD2"/><text x="122" y="256" text-anchor="middle" fill="#1F3B3A">每週自動提醒</text><rect x="192" y="234" width="101" height="34" rx="17" fill="#CFE6DC"/><text x="242" y="256" text-anchor="middle" fill="#1F3B3A">不用記網址</text><rect x="305" y="234" width="157" height="34" rx="17" fill="#D6E8EE"/><text x="384" y="256" text-anchor="middle" fill="#1F3B3A">git clone 就能用</text></g>
+  </g>
+</svg>

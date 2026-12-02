@@ -1,3 +1,5 @@
+![selenium_sports 首圖](docs/banner.svg)
+
 # selenium_sports
 
 每週六、週日早上九點，用你平常的瀏覽器把楊梅運動中心的羽球場預約頁打開，讓你不用記時間、不用找網址。
@@ -6,7 +8,7 @@
 
 ## 它做了什麼
 
-![每週六、週日早上九點](docs/flow.svg)
+![每週六、週日早上九點](docs/steps.svg)
 
 | 步驟 | 誰做 | 說明 |
 | :-: | --- | --- |
@@ -152,7 +154,8 @@ python -m unittest discover -s tests -v
 ├── requirements.txt            book_court.py 需要的套件
 ├── .gitignore
 ├── docs
-│   └── flow.svg
+│   ├── banner.svg
+│   └── steps.svg
 ├── legacy
 │   └── amber_bull_builder.py   最早的版本
 └── tests
