@@ -32,11 +32,38 @@
 
 用你平常的瀏覽器就沒有這個問題，所以改成現在的做法。帳號密碼請讓瀏覽器記住（登入時按「儲存密碼」），不要另外存成文字檔。
 
+## 在家裡的電腦安裝
+
+這個 repo 裡沒有任何東西綁在某一台電腦上，`git clone` 下來就能用。在要用來訂場的那台 Windows 電腦上做一次：
+
+```powershell
+# 1. Get the code (sign in to GitHub in the window that pops up; the repository is private)
+git clone https://github.com/Ga1ou/selenium_sports.git
+
+# 2. Go into the folder
+cd selenium_sports
+
+# 3. Register the Saturday and Sunday 09:00 task
+powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1
+```
+
+| 做完之後 | 怎麼確認 |
+| --- | --- |
+| 排程有沒有註冊成功 | 指令最後會印出 `Registered 'open_badminton_booking': every Saturday and Sunday at 09:00.` |
+| 頁面開不開得出來 | 執行 `python open_booking.py`，或在「工作排程器」裡對 `open_badminton_booking` 按「執行」 |
+| 帳號密碼 | 第一次登入時讓瀏覽器儲存，之後會自動帶入 |
+
+- 那台電腦沒裝 Python 也可以：註冊指令找不到 Python 時，會改成直接叫 Windows 開網頁，只是不會寫紀錄檔。
+- 資料夾之後不要搬走或改名，排程記的是註冊當時的路徑。搬了就再執行一次第 3 步。
+- 程式更新之後，在資料夾裡執行 `git pull` 就會拿到新版，排程不用重新註冊。
+- 公司電腦上的排程已經移除（2026-12-02），避免週一上班時跳出補開的頁面。
+
 ## 需求
 
 - Windows
-- Python 3
+- Git（用來 `git clone`）
 - 平常用的瀏覽器（設成這台電腦的預設瀏覽器）
+- Python 3（建議裝，沒有也能用，見上面）
 
 `open_booking.py` 只用 Python 內建的功能，不用另外安裝套件。
 
@@ -90,7 +117,7 @@ powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Remove
 已經實際跑過、確認可以的：
 
 - `open_booking.py` 能在預設瀏覽器打開預約頁。
-- 排程已註冊並手動觸發過一次，頁面有開出來，紀錄檔有寫入。
+- 排程在公司電腦上註冊並手動觸發過，頁面有開出來，紀錄檔有寫入；有 Python 和沒有 Python 兩種方式都試過。之後已從公司電腦移除。
 - `book_court.py` 能走到登入頁（按掉 4 個提示視窗、勾同意、按確認）。
 
 登入後看到的（2026-12-02 週三，使用者本人登入後的畫面）：
@@ -102,7 +129,7 @@ powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Remove
 
 - 新的一天是幾點開放出來的（午夜，或其他時間）。
 
-- 排程在週六 09:00 自己觸發的那一次（第一次是 2026-12-05）。
+- 在家裡的電腦上 `git clone` 之後的整個安裝過程，以及排程在週六 09:00 自己觸發的那一次。
 - 09:00 夠不夠早。新的一天如果是午夜就放出來，熱門的下午時段到早上可能已經被訂走，那就要把時間改早（`-Time 00:01`）。
 
 ## 測試
