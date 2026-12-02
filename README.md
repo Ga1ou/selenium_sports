@@ -1,19 +1,30 @@
 # selenium_sports
 
-每週一晚上八點，用你平常的瀏覽器把楊梅運動中心的羽球場預約頁打開，讓你不用記時間、不用找網址。
+每週六、週日早上九點，用你平常的瀏覽器把楊梅運動中心的羽球場預約頁打開，讓你不用記時間、不用找網址。
 
 > 程式只負責「準時把頁面開好」。登入、選場地、付款都由你本人做，程式不控制瀏覽器，也不碰帳號密碼。
 
 ## 它做了什麼
 
-![每週一晚上八點](docs/flow.svg)
+![每週六、週日早上九點](docs/flow.svg)
 
 | 步驟 | 誰做 | 說明 |
 | :-: | --- | --- |
-| 1 | 電腦 | Windows 工作排程器在每週一 20:00 執行 `open_booking.py`。 |
+| 1 | 電腦 | Windows 工作排程器在每週六、週日 09:00 執行 `open_booking.py`。 |
 | 2 | 程式 | 用這台電腦的預設瀏覽器打開「羽球場使用須知」頁，效果跟點書籤一樣。 |
 | 3 | 你 | 勾同意、按確認，登入（身分證字號、密碼、「我是真人」驗證）。 |
 | 4 | 你 | 選日期、時段、場地，並在 10 分鐘內刷卡。 |
+
+### 為什麼是週六、週日
+
+網站只開放預約隔天起算 7 天內的場地。想打下週六的球，最早要到這個週六才訂得到；下週日的則是這個週日。
+
+| 哪一天開頁面 | 那天最遠能訂到 | 要訂的 |
+| --- | --- | --- |
+| 週六 09:00 | 下週六 | 下週六下午，連續兩小時 |
+| 週日 09:00 | 下週日 | 下週日下午，連續兩小時 |
+
+場地以一小時為單位，連續兩小時要訂同一面場地相鄰的兩個時段。
 
 ### 為什麼不讓程式自己登入
 
@@ -36,15 +47,15 @@
 python open_booking.py
 ```
 
-### 每週一 20:00 自動開
+### 每週六、週日 09:00 自動開
 
 ```powershell
-# Register a scheduled task: every Monday at 20:00
+# Register a scheduled task: every Saturday and Sunday at 09:00
 powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1
 
 # Pick another time or day
-powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Time 19:58
-powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Day Sunday -Time 12:00
+powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Time 00:01
+powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Day Monday -Time 20:00
 
 # Remove the scheduled task
 powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Remove
@@ -85,14 +96,14 @@ powershell -ExecutionPolicy Bypass -File register_weekly_task.ps1 -Remove
 登入後看到的（2026-12-02 週三，使用者本人登入後的畫面）：
 
 - 流程是四步：登入會員資訊 → 選擇場地日期 → 確認預約資訊 → 完成網路預約。
-- 月曆上可以預約的是 12/03 到 12/09，也就是隔天起算 7 天。照這個規則，週一打開時最遠可以訂到下週一。
+- 月曆上可以預約的是 12/03 到 12/09，也就是隔天起算 7 天。當時是上午 11 點多，12/09 已經開放，所以新的一天在上午 11 點前就放出來了。
 
 還沒有確認的：
 
 - 新的一天是幾點開放出來的（午夜，或其他時間）。
 
-- 排程在週一 20:00 自己觸發的那一次（第一次是 2026-12-07）。
-- 場館實際開放預約的時間。網站只寫「依園區官網公告為準」，20:00 是使用者指定的時間。
+- 排程在週六 09:00 自己觸發的那一次（第一次是 2026-12-05）。
+- 09:00 夠不夠早。新的一天如果是午夜就放出來，熱門的下午時段到早上可能已經被訂走，那就要把時間改早（`-Time 00:01`）。
 
 ## 測試
 
@@ -109,7 +120,7 @@ python -m unittest discover -s tests -v
 .
 ├── README.md
 ├── open_booking.py             準時開預約頁（現在用這支）
-├── register_weekly_task.ps1    註冊每週一 20:00 的排程
+├── register_weekly_task.ps1    註冊每週六、週日 09:00 的排程
 ├── book_court.py               Selenium 版，停在登入頁
 ├── requirements.txt            book_court.py 需要的套件
 ├── .gitignore

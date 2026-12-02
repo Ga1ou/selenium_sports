@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d">
-  <title id="t">每週一晚上八點</title>
-  <desc id="d">Four steps: the scheduled task fires on Monday at 20:00, the booking page opens in your own browser, you sign in, and you choose the court and pay.</desc>
+  <title id="t">每週六、週日早上九點</title>
+  <desc id="d">Four steps: the scheduled task fires on Saturday and Sunday at 09:00, the booking page opens in your own browser, you sign in, and you choose the court and pay.</desc>
   <defs>
     <style>
       .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
@@ -18,7 +18,7 @@
 
   <rect width="1000" height="430" rx="28" fill="#F5F0E6"/>
 
-  <text x="50" y="62" class="serif" font-size="30" font-weight="700" fill="#26231E">每週一晚上八點</text>
+  <text x="50" y="62" class="serif" font-size="30" font-weight="700" fill="#26231E">每週六、週日早上九點</text>
   <text x="50" y="92" class="sans" font-size="17" fill="#6B655A">電腦準時把預約頁開好，接下來由你本人操作</text>
 
   <g stroke="#26231E" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
@@ -44,7 +44,7 @@
       <circle cx="152.5" cy="245" r="29"/>
     </g>
     <circle cx="152.5" cy="245" r="12" fill="#F0DDB0"/>
-    <text x="152.5" y="324" text-anchor="middle" class="sans note">每週一 20:00</text>
+    <text x="152.5" y="324" text-anchor="middle" class="sans note">週六、週日 09:00</text>
     <text x="152.5" y="347" text-anchor="middle" class="sans note">Windows 工作排程器</text>
   </g>
   <g>
