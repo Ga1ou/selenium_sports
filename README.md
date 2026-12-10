@@ -2,6 +2,8 @@
 
 # selenium_sports
 
+> **English summary.** Opens the badminton court booking page of the Yangmei sports centre in your default browser at 09:00 every Saturday and Sunday, scheduled with Windows Task Scheduler, so you do not have to remember the time or look for the link. It only opens the page. Logging in, choosing a court and paying are done by you.
+
 每週六、週日早上九點，用你平常的瀏覽器把楊梅運動中心的羽球場預約頁打開，讓你不用記時間、不用找網址。
 
 > 程式只負責「準時把頁面開好」。登入、選場地、付款都由你本人做，程式不控制瀏覽器，也不碰帳號密碼。
